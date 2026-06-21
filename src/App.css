@@ -1,0 +1,36 @@
+:rot{
+
+   ---background-clor: #0F172A;
+   
+}
+
+body{
+
+  background-color: #0F172A;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 90vh;
+}
+
+.valor{
+
+  background-color: #8B949E;
+  height: 350px;
+  width: 250px;
+  text-align: center;
+  padding: 3px;
+  margin: 0 auto;
+  box-shadow: 5px 2px 1px;
+  border-radius: 20px;
+  border: 1px solid aliceblue;
+}
+.botao{
+
+  margin-bottom: 400px;
+  background-color: aquamarine;
+  height: 40px;
+  margin: 50px;
+  border-radius: 10px;
+  font-size: 25px;
+}
